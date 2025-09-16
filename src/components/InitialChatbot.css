@@ -1,0 +1,20 @@
+.initial-chatbot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* min-height: 100vh;  */
+  background-color: #9fb1bc;
+  margin-top: 200px;
+}
+
+.initial-chatbot img {
+  cursor: pointer;
+  width: 200px; /* Adjust size as needed */
+}
+
+.chatbot-img{
+  height: 50%;
+  width: 50%;
+  cursor:pointer;
+}
+
